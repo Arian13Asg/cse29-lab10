@@ -10,6 +10,8 @@ Produced between 1987 and 1992, the F40 is known for its twin-turbo V8 engine, l
 
 [Learn more about the Ferrari F40](https://www.ferrari.com/en-EN/auto/f40)
 
+![Ferrari F40](Ferrari%20F40.jpeg)
+
 ## Other Pages
 
 - [About Me](madeupfile.html)
